@@ -1,9 +1,10 @@
 function check(a, x) {
-  let flag = 0
+  // your code here
+  let found = false
   for(let i = 0; i < a.length; i++){
-    if(a[i] === x){
-      flag++
+    if(x === a[i]){
+      found =  true
     }
   }
-  return flag !== 0
+  return found
 }
